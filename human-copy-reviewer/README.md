@@ -2,7 +2,7 @@
 
 Um subagente do Claude Code que revisa textos e tira os vícios que fazem a escrita parecer feita por IA. Funciona em português (PT-BR) e inglês, detecta o idioma sozinho e preserva a voz, os fatos e o vocabulário de quem escreveu.
 
-Um arquivo só. Não depende de kit, pacote nem configuração.
+Um arquivo só. Não depende de kit, pacote nem configuração. Faz parte da [Oficina](../README.md), o repositório `luan-flipe/oficina`.
 
 ## O que ele faz
 
@@ -17,10 +17,16 @@ O que ele procura: travessão como pausa dramática, "não é X, é Y", listas d
 
 ## Instalação
 
-Copie `agents/human-copy-reviewer.md` para uma destas pastas:
+Copie [`agents/human-copy-reviewer.md`](agents/human-copy-reviewer.md) (no repositório: `human-copy-reviewer/agents/human-copy-reviewer.md`) para uma destas pastas:
 
 - `~/.claude/agents/` para usar em todos os projetos;
 - `.claude/agents/` na raiz de um projeto para usar só nele.
+
+Pela raiz do repositório clonado:
+
+```
+cp human-copy-reviewer/agents/human-copy-reviewer.md ~/.claude/agents/
+```
 
 Reinicie o Claude Code (ou abra uma sessão nova). O agente aparece em `/agents`.
 
@@ -58,11 +64,11 @@ Depois:
 
 ## Testes
 
-A pasta `evals/` tem 10 textos de teste (metade em PT-BR, metade em inglês, dois já limpos) e um script que confere a saída. Veja `evals/README.md`.
+A pasta `evals/` tem 10 textos de teste (metade em PT-BR, metade em inglês, dois já limpos) e um script que confere a saída. Veja [`evals/README.md`](evals/README.md).
 
 ## Licença
 
-MIT. Veja `LICENSE`.
+MIT. Veja [`LICENSE`](LICENSE).
 
 ---
 
@@ -70,7 +76,7 @@ MIT. Veja `LICENSE`.
 
 A Claude Code subagent that reviews copy and removes the habits that make writing read as AI-generated. It works in Portuguese (PT-BR) and English, detects the language on its own, and keeps the author's voice, facts and vocabulary.
 
-One file. No kit, package or setup.
+One file. No kit, package or setup. Part of the [Oficina](../README.md), the `luan-flipe/oficina` repository.
 
 ### What it does
 
@@ -85,10 +91,16 @@ What it looks for: the em dash as a dramatic pause, "it's not X, it's Y" and "no
 
 ### Install
 
-Copy `agents/human-copy-reviewer.md` to one of these folders:
+Copy [`agents/human-copy-reviewer.md`](agents/human-copy-reviewer.md) (in the repo: `human-copy-reviewer/agents/human-copy-reviewer.md`) to one of these folders:
 
 - `~/.claude/agents/` to use it in every project;
 - `.claude/agents/` at a project root to use it there only.
+
+From the root of the cloned repo:
+
+```
+cp human-copy-reviewer/agents/human-copy-reviewer.md ~/.claude/agents/
+```
 
 Restart Claude Code (or open a new session). The agent shows up in `/agents`.
 
@@ -122,8 +134,8 @@ After:
 
 ### Tests
 
-`evals/` has 10 sample texts (half PT-BR, half English, two already clean) and a script that checks the output. See `evals/README.md`.
+`evals/` has 10 sample texts (half PT-BR, half English, two already clean) and a script that checks the output. See [`evals/README.md`](evals/README.md).
 
 ### License
 
-MIT. See `LICENSE`.
+MIT. See [`LICENSE`](LICENSE).

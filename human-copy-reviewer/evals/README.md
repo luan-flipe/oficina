@@ -11,6 +11,8 @@ Textos de teste para o `human-copy-reviewer` e um script que confere a saída.
 
 ## Rodar o agente
 
+Os comandos abaixo rodam de dentro da pasta `human-copy-reviewer/` do repositório.
+
 Com o agente instalado, numa sessão do Claude Code:
 
 ```
@@ -53,4 +55,4 @@ Sample texts for `human-copy-reviewer` and a script that checks the output.
 - `inputs/clean-*.md`: 2 texts that are already clean. The agent should change almost nothing.
 - `runs/`: real agent outputs. `.v1.out.md` files come from an earlier prompt version.
 
-Run `node evals/check.mjs evals/runs/*.out.md`. It exits 1 on any em dash (U+2014) anywhere in an output, or on a banned phrase inside the revised text section. Then check by hand: nothing invented, no fact lost, voice kept, clean inputs nearly unchanged, labels in the text's language.
+From the `human-copy-reviewer/` folder, run `node evals/check.mjs evals/runs/*.out.md`. It exits 1 on any em dash (U+2014) anywhere in an output, or on a banned phrase inside the revised text section. Then check by hand: nothing invented, no fact lost, voice kept, clean inputs nearly unchanged, labels in the text's language.
